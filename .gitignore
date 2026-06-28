@@ -1,0 +1,61 @@
+# DexForge — Git Ignore Profile
+
+# ============================================================
+# IDE & System Files
+# ============================================================
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ============================================================
+# Build & Distribution
+# ============================================================
+dist/
+build/
+release/
+backend.spec
+backend/jre/
+backend/tools/
+
+# ============================================================
+# Workspace & Decompiled Data
+# ============================================================
+# Ignore the entire workspace directory where sessions are stored
+workspace/
+
+# Also ignore root-level decompile artifacts if they exist
+Java/
+smali/
+
+# ============================================================
+# Frontend (React + Vite)
+# ============================================================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.local
+frontend/.env.local
+frontend/.env.*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================================
+# Backend (Python)
+# ============================================================
+__pycache__/
+backend/__pycache__/
+backend/**/__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+backend/.venv/
+backend/venv/
+.env
+backend/.env
+.pytest_cache/
+.mypy_cache/
