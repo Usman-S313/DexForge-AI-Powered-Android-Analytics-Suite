@@ -10,6 +10,9 @@ analyst for deep code explanation and security review.
 
 `React + Vite + Tailwind + Monaco` &nbsp;·&nbsp; `FastAPI + asyncio` &nbsp;·&nbsp; `Ollama (deepseek-coder)`
 
+<img width="959" height="502" alt="Screenshot 2026-06-28 152301" src="https://github.com/user-attachments/assets/955685e7-9ffe-482a-89f7-768fad657aa1" />
+
+
 </div>
 
 ---
